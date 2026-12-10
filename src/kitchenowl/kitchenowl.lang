@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the KitchenOwl TOS 7 Docker application.
+# File name MUST be: kitchenowl.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "KitchenOwl"
+auth = "__PUBLISHER__"
+descript = "KitchenOwl 是在您的 TerraMaster NAS 单个容器中运行的家庭共享应用，用于购物清单、食谱、膳食计划和支出，基于官方 tombursch/kitchenowl Docker Hub 容器镜像打包（AGPL-3.0），无需外部数据库；内嵌 SQLite 数据库和上传文件保存在应用数据文件夹中。首次启动时会随机生成 JWT 密钥并保存为应用数据文件夹中的 jwt-secret.txt，请妥善保管该文件夹。首位访问者将创建所有者（管理员）账户，因此安装后请立即完成设置；开放注册保持关闭。未加密的 HTTP：仅在可信局域网中使用，切勿暴露到互联网。首次下载约 357 MB。"
+
+[zh-hk]
+name = "KitchenOwl"
+auth = "__PUBLISHER__"
+descript = "KitchenOwl 是在您的 TerraMaster NAS 單個容器中運行的家庭共享應用程式，用於購物清單、食譜、膳食計劃和支出，基於官方 tombursch/kitchenowl Docker Hub 容器映像打包（AGPL-3.0），無需外部資料庫；內嵌 SQLite 資料庫和上傳檔案保存在應用程式資料夾中。首次啟動時會隨機生成 JWT 密鑰並保存為應用程式資料夾中的 jwt-secret.txt，請妥善保管該資料夾。首位訪客將建立擁有者（管理員）帳戶，因此安裝後請立即完成設定；開放註冊保持關閉。未加密的 HTTP：僅在可信區域網路中使用，切勿暴露到互聯網。首次下載約 357 MB。"
+
+[en-us]
+name = "KitchenOwl"
+auth = "__PUBLISHER__"
+descript = "KitchenOwl is a household sharing app for shopping lists, recipes, meal planning and expenses in a single container on your TerraMaster NAS, packaged from the official tombursch/kitchenowl Docker Hub container image (AGPL-3.0). No external database is needed; the embedded SQLite database and uploaded files are stored in the app data folder. A random JWT secret is generated on first start and saved as jwt-secret.txt in the app data folder: keep the folder private. The first visitor creates the owner (admin) account, so set it up immediately after installing; open registration stays off. Unencrypted HTTP: trusted LAN only, never expose it to the internet. First download about 357 MB."
+
+[ko-kr]
+name = "KitchenOwl"
+auth = "__PUBLISHER__"
+descript = "KitchenOwl은 TerraMaster NAS의 단일 컨테이너에서 실행되는 가정 공유 앱으로 쇼핑 목록, 레시피, 식단 계획, 지출을 다루며 공식 tombursch/kitchenowl Docker Hub 컨테이너 이미지(AGPL-3.0)로 패키징되었습니다. 외부 데이터베이스가 필요 없으며 내장 SQLite 데이터베이스와 업로드 파일은 앱 데이터 폴더에 저장됩니다. 첫 실행 시 무작위 JWT 비밀키가 생성되어 앱 데이터 폴더의 jwt-secret.txt로 저장되니 폴더를 비공개로 유지하세요. 첫 방문자가 소유자(관리자) 계정을 만들므로 설치 직후 바로 설정하세요. 공개 가입은 꺼져 있습니다. 암호화되지 않은 HTTP: 신뢰할 수 있는 LAN에서만 사용하고 인터넷에 노출하지 마세요. 첫 다운로드 약 357 MB."
+
+[ja-jp]
+name = "KitchenOwl"
+auth = "__PUBLISHER__"
+descript = "KitchenOwl は TerraMaster NAS の単一コンテナで動作する家庭共有アプリで、買い物リスト・レシピ・献立計画・家計を扱い、公式 tombursch/kitchenowl Docker Hub コンテナイメージ（AGPL-3.0）からパッケージングされています。外部データベースは不要で、内蔵 SQLite データベースとアップロードファイルはアプリデータフォルダに保存されます。初回起動時に JWT シークレットがランダム生成され、アプリデータフォルダの jwt-secret.txt に保存されます。フォルダは非公開に保ってください。最初の訪問者が所有者（管理者）アカウントを作成するため、インストール直後にすぐ設定してください。公開登録はオフのままです。暗号化なしの HTTP：信頼できる LAN のみで使い、インターネットに公開しないでください。初回ダウンロード約 357 MB。"
+
+[de-de]
+name = "KitchenOwl"
+auth = "__PUBLISHER__"
+descript = "KitchenOwl ist eine Haushalts-App für gemeinsame Einkaufslisten, Rezepte, Essensplanung und Ausgaben in einem einzigen Container auf Ihrem TerraMaster NAS, gepackt aus dem offiziellen tombursch/kitchenowl Docker Hub Container-Image (AGPL-3.0). Keine externe Datenbank nötig; die eingebettete SQLite-Datenbank und hochgeladene Dateien werden im App-Datenordner gespeichert. Beim ersten Start wird ein zufälliges JWT-Geheimnis erzeugt und als jwt-secret.txt im App-Datenordner gespeichert: Halten Sie den Ordner privat. Der erste Besucher erstellt das Eigentümer- (Admin-) Konto, richten Sie es also sofort nach der Installation ein; die offene Registrierung bleibt aus. Unverschlüsseltes HTTP: nur im vertrauenswürdigen LAN, niemals ins Internet stellen. Erster Download ca. 357 MB."
+
+[fr-fr]
+name = "KitchenOwl"
+auth = "__PUBLISHER__"
+descript = "KitchenOwl est une application de partage familial pour listes de courses, recettes, planification de repas et dépenses, dans un seul conteneur sur votre NAS TerraMaster, emballée depuis l'image officielle tombursch/kitchenowl de Docker Hub (AGPL-3.0). Aucune base de données externe n'est nécessaire ; la base SQLite intégrée et les fichiers téléversés sont stockés dans le dossier de données de l'application. Un secret JWT aléatoire est généré au premier démarrage et enregistré sous jwt-secret.txt dans le dossier de données : gardez le dossier privé. Le premier visiteur crée le compte propriétaire (admin), configurez-le donc immédiatement après l'installation ; l'inscription ouverte reste désactivée. HTTP non chiffré : LAN de confiance uniquement, ne l'exposez jamais à internet. Premier téléchargement environ 357 Mo."
+
+[it-it]
+name = "KitchenOwl"
+auth = "__PUBLISHER__"
+descript = "KitchenOwl è un'app di condivisione domestica per liste della spesa, ricette, pianificazione dei pasti e spese in un singolo container sul tuo NAS TerraMaster, pacchettizzata dall'immagine ufficiale tombursch/kitchenowl di Docker Hub (AGPL-3.0). Nessun database esterno è necessario; il database SQLite integrato e i file caricati sono salvati nella cartella dati dell'app. Al primo avvio viene generato un segreto JWT casuale, salvato come jwt-secret.txt nella cartella dati: mantieni la cartella privata. Il primo visitatore crea l'account proprietario (admin), quindi configuralo subito dopo l'installazione; la registrazione aperta resta disattivata. HTTP non cifrato: solo LAN fidata, non esporla mai a internet. Primo download circa 357 MB."
+
+[es-es]
+name = "KitchenOwl"
+auth = "__PUBLISHER__"
+descript = "KitchenOwl es una aplicación de uso compartido en el hogar para listas de la compra, recetas, planificación de comidas y gastos en un solo contenedor en tu NAS TerraMaster, empaquetada desde la imagen oficial tombursch/kitchenowl de Docker Hub (AGPL-3.0). No se necesita base de datos externa; la base de datos SQLite integrada y los archivos subidos se guardan en la carpeta de datos de la app. En el primer inicio se genera un secreto JWT aleatorio y se guarda como jwt-secret.txt en la carpeta de datos: mantén la carpeta privada. El primer visitante crea la cuenta de propietario (administrador), así que configúrala inmediatamente después de instalar; el registro abierto permanece desactivado. HTTP sin cifrar: solo LAN de confianza, nunca lo expongas a internet. Primera descarga unos 357 MB."
+
+[hu-hu]
+name = "KitchenOwl"
+auth = "__PUBLISHER__"
+descript = "A KitchenOwl háztartási megosztó alkalmazás bevásárlólistákhoz, receptekhez, étkezés-tervezéshez és kiadásokhoz, egyetlen konténerben a TerraMaster NAS-on, a hivatalos tombursch/kitchenowl Docker Hub konténerképből csomagolva (AGPL-3.0). Nincs szükség külső adatbázisra; a beágyazott SQLite adatbázis és a feltöltött fájlok az alkalmazás adatkönyvtárában tárolódnak. Az első indításkor véletlen JWT-titok generálódik, és jwt-secret.txt néven mentődik az adatkönyvtárba: tartsa a könyvtárat privátnak. Az első látogató hozza létre a tulajdonosi (admin) fiókot, ezért telepítés után azonnal állítsa be; a nyílt regisztráció kikapcsolva marad. Titkosítatlan HTTP: csak megbízható LAN-on, soha ne tegye ki az internetre. Első letöltés kb. 357 MB."
+
+[pl-pl]
+name = "KitchenOwl"
+auth = "__PUBLISHER__"
+descript = "KitchenOwl to aplikacja do współdzielenia w gospodarstwie domowym: listy zakupów, przepisy, planowanie posiłków i wydatki w jednym kontenerze na Twoim NAS TerraMaster, spakowana z oficjalnego obrazu tombursch/kitchenowl z Docker Hub (AGPL-3.0). Zewnętrzna baza danych nie jest potrzebna; wbudowana baza SQLite i przesłane pliki są przechowywane w folderze danych aplikacji. Przy pierwszym uruchomieniu generowany jest losowy sekret JWT i zapisywany jako jwt-secret.txt w folderze danych: chroń folder. Pierwszy odwiedzający tworzy konto właściciela (admina), więc skonfiguruj je natychmiast po instalacji; otwarta rejestracja pozostaje wyłączona. Nieszyfrowane HTTP: tylko zaufana sieć LAN, nigdy nie wystawiaj do internetu. Pierwsze pobranie ok. 357 MB."
+
+[tr-tr]
+name = "KitchenOwl"
+auth = "__PUBLISHER__"
+descript = "KitchenOwl, TerraMaster NAS'ınızda tek bir kapsayıcıda alışveriş listeleri, tarifler, yemek planlama ve harcamalar için bir ev paylaşım uygulamasıdır; resmi tombursch/kitchenowl Docker Hub kapsayıcı görüntüsünden paketlenmiştir (AGPL-3.0). Harici veritabanı gerekmez; gömülü SQLite veritabanı ve yüklenen dosyalar uygulama veri klasöründe saklanır. İlk başlatmada rastgele bir JWT sırrı oluşturulur ve veri klasörüne jwt-secret.txt olarak kaydedilir: klasörü gizli tutun. İlk ziyaretçi sahip (yönetici) hesabını oluşturur, bu yüzden kurulumdan hemen sonra ayarlayın; açık kayıt kapalı kalır. Şifresiz HTTP: yalnızca güvenilir LAN, asla internete açmayın. İlk indirme yaklaşık 357 MB."
+
+[ru-ru]
+name = "KitchenOwl"
+auth = "__PUBLISHER__"
+descript = "KitchenOwl — приложение для совместного ведения хозяйства: списки покупок, рецепты, планирование питания и расходы в одном контейнере на вашем NAS TerraMaster, упакованное из официального образа tombursch/kitchenowl с Docker Hub (AGPL-3.0). Внешняя база данных не нужна; встроенная база SQLite и загруженные файлы хранятся в папке данных приложения. При первом запуске генерируется случайный секрет JWT и сохраняется как jwt-secret.txt в папке данных: держите папку приватной. Первый посетитель создаёт учётную запись владельца (администратора), поэтому настройте её сразу после установки; открытая регистрация остаётся выключенной. Нешифрованный HTTP: только доверенная LAN, никогда не открывайте в интернет. Первая загрузка около 357 МБ."
+
+[pt-pt]
+name = "KitchenOwl"
+auth = "__PUBLISHER__"
+descript = "O KitchenOwl é uma aplicação de partilha doméstica para listas de compras, receitas, planeamento de refeições e despesas num único contentor no seu NAS TerraMaster, empacotada a partir da imagem oficial tombursch/kitchenowl do Docker Hub (AGPL-3.0). Não é necessária base de dados externa; a base SQLite incorporada e os ficheiros carregados ficam na pasta de dados da aplicação. No primeiro arranque é gerado um segredo JWT aleatório, guardado como jwt-secret.txt na pasta de dados: mantenha a pasta privada. O primeiro visitante cria a conta de proprietário (admin), por isso configure-a imediatamente após a instalação; o registo aberto permanece desativado. HTTP não cifrado: apenas LAN de confiança, nunca exponha à internet. Primeira transferência cerca de 357 MB."
+
+[cs-cz]
+name = "KitchenOwl"
+auth = "__PUBLISHER__"
+descript = "KitchenOwl je aplikace pro sdílení v domácnosti: nákupní seznamy, recepty, plánování jídel a výdaje v jediném kontejneru na vašem NAS TerraMaster, zabalená z oficiálního obrazu tombursch/kitchenowl z Docker Hub (AGPL-3.0). Externí databáze není potřeba; vestavěná databáze SQLite a nahrané soubory jsou uloženy ve složce dat aplikace. Při prvním spuštění se vygeneruje náhodný JWT secret a uloží se jako jwt-secret.txt ve složce dat: složku chraňte. První návštěvník vytvoří účet vlastníka (admina), takže jej nastavte ihned po instalaci; otevřená registrace zůstává vypnutá. Nešifrované HTTP: pouze důvěryhodná LAN, nikdy nevystavujte internetu. První stažení asi 357 MB."
+
+[da-dk]
+name = "KitchenOwl"
+auth = "__PUBLISHER__"
+descript = "KitchenOwl er en app til deling i husstanden: indkøbslister, opskrifter, madplanlægning og udgifter i en enkelt container på din TerraMaster NAS, pakket fra det officielle tombursch/kitchenowl Docker Hub-containerimage (AGPL-3.0). Ingen ekstern database er nødvendig; den indlejrede SQLite-database og uploadede filer gemmes i appens datamappe. Ved første start genereres en tilfældig JWT-hemmelighed og gemmes som jwt-secret.txt i datamappen: hold mappen privat. Den første besøgende opretter ejer- (admin-) kontoen, så sæt den op straks efter installation; åben registrering forbliver slået fra. Ukrypteret HTTP: kun betroet LAN, udstil den aldrig på internettet. Første download ca. 357 MB."
+
+[nl-nl]
+name = "KitchenOwl"
+auth = "__PUBLISHER__"
+descript = "KitchenOwl is een app voor delen in het huishouden: boodschappenlijsten, recepten, maaltijdplanning en uitgaven in één container op uw TerraMaster NAS, verpakt vanuit de officiële tombursch/kitchenowl Docker Hub-containerimage (AGPL-3.0). Geen externe database nodig; de ingebouwde SQLite-database en geüploade bestanden worden opgeslagen in de app-datamap. Bij de eerste start wordt een willekeurig JWT-geheim gegenereerd en opgeslagen als jwt-secret.txt in de datamap: houd de map privé. De eerste bezoeker maakt het eigenaars- (admin-)account aan, stel het dus direct na installatie in; open registratie blijft uit. Onversleuteld HTTP: alleen vertrouwd LAN, stel nooit bloot aan internet. Eerste download circa 357 MB."
+
+[nb-no]
+name = "KitchenOwl"
+auth = "__PUBLISHER__"
+descript = "KitchenOwl er en app for deling i husholdningen: handlelister, oppskrifter, måltidsplanlegging og utgifter i én container på din TerraMaster NAS, pakket fra det offisielle tombursch/kitchenowl Docker Hub-containerbildet (AGPL-3.0). Ingen ekstern database er nødvendig; den innebygde SQLite-databasen og opplastede filer lagres i appens datamappe. Ved første oppstart genereres en tilfeldig JWT-hemmelighet og lagres som jwt-secret.txt i datamappen: hold mappen privat. Den første besøkende oppretter eier- (admin-)kontoen, så sett den opp umiddelbart etter installasjon; åpen registrering forblir av. Ukryptert HTTP: bare betrodd LAN, eksponer den aldri for internett. Første nedlasting ca. 357 MB."
+
+[sv-se]
+name = "KitchenOwl"
+auth = "__PUBLISHER__"
+descript = "KitchenOwl är en app för delning i hushållet: inköpslistor, recept, måltidsplanering och utgifter i en enda container på din TerraMaster NAS, paketerad från den officiella tombursch/kitchenowl Docker Hub-containerbilden (AGPL-3.0). Ingen extern databas behövs; den inbäddade SQLite-databasen och uppladdade filer lagras i appens datamapp. Vid första start genereras en slumpmässig JWT-hemlighet och sparas som jwt-secret.txt i datamappen: håll mappen privat. Den första besökaren skapar ägar- (admin-)kontot, så ställ in det direkt efter installation; öppen registrering förblir avstängd. Okrypterad HTTP: endast betrott LAN, exponera den aldrig mot internet. Första nedladdning ca 357 MB."
+
+[el-gr]
+name = "KitchenOwl"
+auth = "__PUBLISHER__"
+descript = "Το KitchenOwl είναι εφαρμογή κοινής χρήσης στο νοικοκυριό: λίστες αγορών, συνταγές, προγραμματισμός γευμάτων και έξοδα σε ένα μόνο container στο NAS TerraMaster σας, συσκευασμένη από την επίσημη εικόνα tombursch/kitchenowl του Docker Hub (AGPL-3.0). Δεν χρειάζεται εξωτερική βάση δεδομένων· η ενσωματωμένη βάση SQLite και τα μεταφορτωμένα αρχεία αποθηκεύονται στον φάκελο δεδομένων της εφαρμογής. Στην πρώτη εκκίνηση δημιουργείται τυχαίο μυστικό JWT και αποθηκεύεται ως jwt-secret.txt στον φάκελο δεδομένων: κρατήστε τον φάκελο ιδιωτικό. Ο πρώτος επισκέπτης δημιουργεί τον λογαριασμό ιδιοκτήτη (admin), οπότε ρυθμίστε τον αμέσως μετά την εγκατάσταση· η ανοιχτή εγγραφή παραμένει απενεργοποιημένη. Μη κρυπτογραφημένο HTTP: μόνο αξιόπιστο LAN, ποτέ μην το εκθέτετε στο διαδίκτυο. Πρώτη λήψη περίπου 357 MB."
+
+[ro-ro]
+name = "KitchenOwl"
+auth = "__PUBLISHER__"
+descript = "KitchenOwl este o aplicație de partajare în gospodărie: liste de cumpărături, rețete, planificarea meselor și cheltuieli într-un singur container pe NAS-ul TerraMaster, împachetată din imaginea oficială tombursch/kitchenowl de pe Docker Hub (AGPL-3.0). Nu este necesară o bază de date externă; baza SQLite încorporată și fișierele încărcate sunt stocate în folderul de date al aplicației. La prima pornire se generează un secret JWT aleatoriu, salvat ca jwt-secret.txt în folderul de date: păstrați folderul privat. Primul vizitator creează contul de proprietar (admin), așa că configurați-l imediat după instalare; înregistrarea deschisă rămâne dezactivată. HTTP necriptat: doar LAN de încredere, nu-l expuneți niciodată la internet. Prima descărcare circa 357 MB."
+
+[th-th]
+name = "KitchenOwl"
+auth = "__PUBLISHER__"
+descript = "KitchenOwl เป็นแอปแชร์ในครัวเรือนสำหรับรายการซื้อของ สูตรอาหาร การวางแผนมื้ออาหาร และค่าใช้จ่าย ในคอนเทนเนอร์เดียวบน TerraMaster NAS ของคุณ แพ็กจากอิมเมจทางการ tombursch/kitchenowl บน Docker Hub (AGPL-3.0) ไม่ต้องใช้ฐานข้อมูลภายนอก ฐานข้อมูล SQLite ในตัวและไฟล์ที่อัปโหลดจะถูกเก็บในโฟลเดอร์ข้อมูลของแอป เมื่อเริ่มครั้งแรก ความลับ JWT จะถูกสร้างแบบสุ่มและบันทึกเป็น jwt-secret.txt ในโฟลเดอร์ข้อมูล โปรดเก็บโฟลเดอร์ไว้เป็นส่วนตัว ผู้เยี่ยมชมคนแรกจะสร้างบัญชีเจ้าของ (ผู้ดูแลระบบ) ดังนั้นโปรดตั้งค่าทันทีหลังติดตั้ง การลงทะเบียนแบบเปิดยังคงปิดอยู่ HTTP ไม่เข้ารหัส: ใช้เฉพาะ LAN ที่เชื่อถือได้ อย่าเปิดสู่อินเทอร์เน็ต ดาวน์โหลดครั้งแรกประมาณ 357 MB"
+
+[vi-vn]
+name = "KitchenOwl"
+auth = "__PUBLISHER__"
+descript = "KitchenOwl là ứng dụng chia sẻ trong gia đình cho danh sách mua sắm, công thức nấu ăn, lập kế hoạch bữa ăn và chi tiêu trong một container duy nhất trên NAS TerraMaster của bạn, đóng gói từ hình ảnh chính thức tombursch/kitchenowl trên Docker Hub (AGPL-3.0). Không cần cơ sở dữ liệu bên ngoài; cơ sở dữ liệu SQLite tích hợp và tệp đã tải lên được lưu trong thư mục dữ liệu của ứng dụng. Khi khởi động lần đầu, một bí mật JWT ngẫu nhiên được tạo và lưu thành jwt-secret.txt trong thư mục dữ liệu: hãy giữ thư mục riêng tư. Khách truy cập đầu tiên tạo tài khoản chủ sở hữu (quản trị viên), vì vậy hãy thiết lập ngay sau khi cài đặt; đăng ký mở vẫn tắt. HTTP không mã hóa: chỉ dùng LAN đáng tin cậy, không bao giờ phơi bày ra internet. Tải xuống lần đầu khoảng 357 MB."
+
+[id-id]
+name = "KitchenOwl"
+auth = "__PUBLISHER__"
+descript = "KitchenOwl adalah aplikasi berbagi rumah tangga untuk daftar belanja, resep, perencanaan makanan, dan pengeluaran dalam satu kontainer di NAS TerraMaster Anda, dikemas dari citra resmi tombursch/kitchenowl di Docker Hub (AGPL-3.0). Tidak perlu basis data eksternal; basis data SQLite tertanam dan berkas yang diunggah disimpan di folder data aplikasi. Saat pertama kali dimulai, rahasia JWT acak dibuat dan disimpan sebagai jwt-secret.txt di folder data: jaga folder tetap pribadi. Pengunjung pertama membuat akun pemilik (admin), jadi atur segera setelah pemasangan; pendaftaran terbuka tetap nonaktif. HTTP tanpa enkripsi: hanya LAN tepercaya, jangan pernah mengeksposnya ke internet. Unduhan pertama sekitar 357 MB."
+
+[ar-sa]
+name = "KitchenOwl"
+auth = "__PUBLISHER__"
+descript = "KitchenOwl هو تطبيق مشاركة منزلي لقوائم التسوق والوصفات وتخطيط الوجبات والمصروفات في حاوية واحدة على جهاز TerraMaster NAS الخاص بك، مُجمّع من صورة tombursch/kitchenowl الرسمية على Docker Hub (AGPL-3.0). لا حاجة لقاعدة بيانات خارجية؛ تُحفظ قاعدة بيانات SQLite المدمجة والملفات المرفوعة في مجلد بيانات التطبيق. عند أول تشغيل يُنشأ سر JWT عشوائي ويُحفظ باسم jwt-secret.txt في مجلد البيانات: حافظ على خصوصية المجلد. أول زائر ينشئ حساب المالك (المسؤول)، لذا قم بإعداده فورًا بعد التثبيت؛ يبقى التسجيل المفتوح متوقفًا. HTTP غير مشفر: شبكة LAN موثوقة فقط، ولا تعرّضه للإنترنت أبدًا. التنزيل الأول حوالي 357 MB."
+
+[he-il]
+name = "KitchenOwl"
+auth = "__PUBLISHER__"
+descript = "KitchenOwl היא אפליקציית שיתוף ביתית לרשימות קניות, מתכונים, תכנון ארוחות והוצאות במכולה אחת ב-NAS TerraMaster שלך, ארוזה מהתמונה הרשמית tombursch/kitchenowl ב-Docker Hub (AGPL-3.0). אין צורך במסד נתונים חיצוני; מסד הנתונים SQLite המובנה והקבצים שהועלו נשמרים בתיקיית הנתונים של האפליקציה. בהפעלה הראשונה נוצר סוד JWT אקראי ונשמר כ-jwt-secret.txt בתיקיית הנתונים: שמור על התיקייה פרטית. המבקר הראשון יוצר את חשבון הבעלים (מנהל), לכן הגדר אותו מיד לאחר ההתקנה; ההרשמה הפתוחה נשארת כבויה. HTTP לא מוצפן: LAN מהימן בלבד, לעולם אל תחשוף לאינטרנט. הורדה ראשונה כ-357 MB."

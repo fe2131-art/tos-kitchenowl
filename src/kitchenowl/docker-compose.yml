@@ -1,0 +1,111 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official KitchenOwl all-in-one image
+    # (tombursch/kitchenowl on Docker Hub, the
+    # upstream author's own image named in its
+    # README and docker-compose-single.yml),
+    # version-pinned to the v0.9.1 tag for amd64
+    # and arm64 (verified from the registry
+    # index), not latest. KitchenOwl is a
+    # household app for shared shopping lists,
+    # recipes, meal planning and expenses in one
+    # container (frontend and backend together);
+    # no external database is needed (embedded
+    # SQLite, verified live).
+    image: tombursch/kitchenowl:v0.9.1
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      # The TOS data folder holds everything:
+      # database.db (the SQLite database with all
+      # households, lists and recipes), upload/
+      # (uploaded files) and jwt-secret.txt (the
+      # generated JWT secret, see below). An empty
+      # folder is safe: the entrypoint wrapper
+      # creates the secret file and the image's own
+      # entrypoint creates upload/ and runs the
+      # database migration, then first start serves
+      # the onboarding page (verified live). Keep
+      # the folder private: it holds all data and
+      # the JWT secret.
+      - /Volume1/DockerAppData/__APP_ID__/data:/data
+    # Web interface only (8080 inside the
+    # container, KitchenOwl's own port; the
+    # internal uwsgi socket on 5000 is not
+    # published).
+    ports:
+      - "18210:8080"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+      # Open registration stays off (the upstream
+      # default): new accounts are created by
+      # invitation from an existing user, not by
+      # self-registration.
+      - OPEN_REGISTRATION=false
+    # No credential is packaged. The image's
+    # built-in JWT_SECRET_KEY default
+    # (PLEASE_CHANGE_ME) must never be used, so
+    # this wrapper generates a random secret on
+    # first start, saves it as jwt-secret.txt in
+    # the TOS data folder (mode 600) and passes
+    # it via JWT_SECRET_KEY; on later starts it
+    # reuses that file. No account is packaged
+    # either: the first visitor runs the
+    # onboarding and creates the owner (admin)
+    # account, so set it up immediately after
+    # installing (see the .lang, disclosed in
+    # all 26 languages). Importing a recipe from
+    # the web makes the server fetch that page.
+    # Household data is handled over plain HTTP,
+    # so use it only on a trusted LAN and never
+    # expose it to the internet (see the .lang).
+    # The wrapper then execs the image's own
+    # entrypoint with the image's own command
+    # (it chowns /data, drops to the kitchenowl
+    # user, runs the migration and starts
+    # uwsgi). One repair first: when IPv6 is
+    # unavailable the entrypoint strips [::]
+    # from wsgi.ini, which leaves the uwsgi
+    # http router's "http-to = :5000" unable to
+    # reach the worker (observed live: empty
+    # replies); pointing it at 127.0.0.1:5000
+    # in exactly that case fixes it, and the
+    # IPv6 case is left untouched.
+    entrypoint:
+      - /bin/sh
+      - -c
+      - |
+        set -e
+        mkdir -p /data
+        if [ ! -s /data/jwt-secret.txt ]; then
+          head -c 32 /dev/urandom | od -An -tx1 | tr -d ' \n' > /data/jwt-secret.txt
+          chmod 600 /data/jwt-secret.txt
+        fi
+        JWT_SECRET_KEY=$(cat /data/jwt-secret.txt)
+        export JWT_SECRET_KEY
+        if [ ! -f /proc/net/if_inet6 ]; then
+          sed -i 's/http-to = :5000/http-to = 127.0.0.1:5000/' /usr/src/kitchenowl/wsgi.ini
+        fi
+        exec ./entrypoint.sh --ini wsgi.ini:web --gevent 200 --max-fd 1048576
+    healthcheck:
+      # HTTP probe of /api/onboarding with curl
+      # (present in the image): it answers 200
+      # with the onboarding state before and after
+      # setup, so it tests the backend through
+      # the published web port. Proxy variables
+      # are unset first so the probe always goes
+      # directly to loopback. Verified live:
+      # exit 0 against the running server, exit 1
+      # against a wrong port.
+      test: ["CMD-SHELL", "unset http_proxy https_proxy HTTP_PROXY HTTPS_PROXY; curl -fsS -o /dev/null http://127.0.0.1:8080/api/onboarding"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18210
+    protocol: http
