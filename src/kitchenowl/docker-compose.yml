@@ -17,19 +17,28 @@ services:
     image: tombursch/kitchenowl:v0.9.1
     container_name: __APP_ID__
     restart: unless-stopped
+    # V1 fix 2026-12-14: the image entrypoint chowns
+    # /data, drops to the kitchenowl user, runs the
+    # migration and starts uwsgi; made explicit here.
+    # The TOS installer chowns the data folder to this
+    # user. Boot check must confirm the entrypoint
+    # tolerates running unprivileged (chown step) and
+    # that the IPv6-conditional wsgi.ini edit is not
+    # needed (it writes an image-owned file).
+    user: "kitchenowl"
+    # The TOS data folder holds everything:
+    # database.db (the SQLite database with all
+    # households, lists and recipes), upload/
+    # (uploaded files) and jwt-secret.txt (the
+    # generated JWT secret, see below). An empty
+    # folder is safe: the entrypoint wrapper
+    # creates the secret file and the image's own
+    # entrypoint creates upload/ and runs the
+    # database migration, then first start serves
+    # the onboarding page (verified live). Keep
+    # the folder private: it holds all data and
+    # the JWT secret.
     volumes:
-      # The TOS data folder holds everything:
-      # database.db (the SQLite database with all
-      # households, lists and recipes), upload/
-      # (uploaded files) and jwt-secret.txt (the
-      # generated JWT secret, see below). An empty
-      # folder is safe: the entrypoint wrapper
-      # creates the secret file and the image's own
-      # entrypoint creates upload/ and runs the
-      # database migration, then first start serves
-      # the onboarding page (verified live). Keep
-      # the folder private: it holds all data and
-      # the JWT secret.
       - /Volume1/DockerAppData/__APP_ID__/data:/data
     # Web interface only (8080 inside the
     # container, KitchenOwl's own port; the
